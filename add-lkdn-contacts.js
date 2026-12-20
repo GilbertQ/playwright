@@ -114,12 +114,12 @@ async function cargarTodosLosPerfiles() {
 
         await page.waitForTimeout(1200);
     }
-/*
+
     console.log(
         'Total de perfiles:',
         await lista.locator('[role="listitem"]').count()
     );
-    */
+  
 }
 
 await cargarTodosLosPerfiles();
